@@ -1,16 +1,5 @@
-# ola
+# ola2
 
-OLA Electric Flagship Showcase built with React, Vite, Tailwind CSS, and Framer Motion.
+OLA Electric Flagship Showcase — Vinayaka Corporation LLP, Vijayawada.
 
-## Development
-
-```bash
-npm install
-npm run dev
-```
-
-## Production Build
-
-```bash
-npm run build
-```
+The complete application lives in the [`frontend`](./frontend) folder. See [`frontend/README.md`](./frontend/README.md) for setup and deployment details.
